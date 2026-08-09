@@ -1,0 +1,57 @@
+# depslib dependency file v1.0
+1776938634 source:c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\graphe.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"GRAPHEPRIM.h"
+
+1774637774 source:c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\lstint.c
+
+1776625384 source:c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\eltart.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"ELTARTICLE.h"
+	"ELTARTPRIM.h"
+
+1776632729 c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\eltarticle.h
+
+1778144974 source:c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<string.h>
+	"ELTARTICLE.h"
+	"ELTARTPRIM.h"
+	"LSTARTPRIM.h"
+	"GRAPHEPRIM.h"
+	"fakesdb.h"
+
+1774727642 c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\grapheprim.h
+	"ELTARTPRIM.h"
+	"GRAPHE.h"
+
+1774726940 c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\eltartprim.h
+	"ELTARTICLE.h"
+
+1776636254 c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\graphe.h
+	"ELTARTICLE.h"
+	"LSTARTPRIM.h"
+	"LSTART.h"
+
+1774727152 c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\lstartprim.h
+	"LSTART.h"
+
+1776636254 c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\lstart.h
+	<stdio.h>
+	<stdlib.h>
+	"ELTARTICLE.h"
+
+1776939705 source:c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\lstart.c
+	<stdlib.h>
+	<stdio.h>
+	"ELTARTPRIM.h"
+	"LSTARTPRIM.h"
+
+1776621181 c:\users\hp\onedrive\bureau\cprojects\rev asd1\serie 6\projet asd 2\fakesdb.h
+
